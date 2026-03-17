@@ -95,7 +95,7 @@ public class GestionAlumnos {
 	}
 	
 	public static int busquedaPosAlumno(ArrayList<Alumno> lista, String cad) {
-		int pos = -1;
+		int pos = -1; 
 		int cont = 0;
 		
 		for(Alumno a : lista) {
@@ -105,6 +105,6 @@ public class GestionAlumnos {
 			cont++;
 		}
 		
-		return pos; 
+		return pos;  // si no ha encontrado la pos del alumno se devuelve -1
 	}
 }
