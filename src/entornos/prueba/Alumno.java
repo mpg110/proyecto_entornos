@@ -45,7 +45,7 @@ public class Alumno {
 
 	@Override
 	public String toString() {
-		return "Alumno [nia_propio=" + nia_propio + ", nombre=" + nombreAlumno + ", empresa=" + empresa + "]" + "\n";
+		return "Alumno [Nia_propio=" + nia_propio + ", Nombre=" + nombreAlumno + ", Empresa=" + empresa + "]" + "\n";
 	}
 
 	@Override
