@@ -14,6 +14,7 @@ public class GestionAlumnos {
 		System.out.println("");
 		cambiarAlumno(listaA);
 		muestraLista(listaA);
+		System.out.println("Creando conflicto en la rama principal");
 	}
 	
 	public static void inicializa(ArrayList<Alumno> listaAlum) {
