@@ -46,6 +46,6 @@ public class DAM extends Alumno{
 
 	@Override
 	public String toString() {
-		return "Dam - " + super.nombreAlumno + "[bbdd=" + basesDatos + ", movil=" + movil + ", escritorio=" + escritorio + "]" + "\n";
+		return "Dam - " + super.nombreAlumno + "[BBDD=" + basesDatos + ", Movil=" + movil + ", Escritorio=" + escritorio + "]" + "\n";
 	}
 }
