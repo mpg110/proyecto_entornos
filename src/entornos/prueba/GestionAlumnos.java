@@ -14,6 +14,7 @@ public class GestionAlumnos {
 		System.out.println("");
 		cambiarAlumno(listaA);
 		muestraLista(listaA);
+		System.out.println("Esto es una prueba en la rama secundaria");
 	}
 	
 	public static void inicializa(ArrayList<Alumno> listaAlum) {
